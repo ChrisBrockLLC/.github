@@ -13,7 +13,7 @@
 
 | | Product | What it does |
 |---|---|---|
-| 🟢 | **[Keel GRC](https://keelgrc.com)** | Governance, risk, and compliance where evidence is collected once and satisfies many frameworks: 25+ frameworks, 250+ crosswalked controls, AI-assisted questionnaire answers with citations. |
+| 🟢 | **[Keel GRC](https://keelgrc.com)** | Governance, risk, and compliance where evidence is collected once and satisfies many frameworks: 25+ frameworks, 300+ crosswalked controls, AI-assisted questionnaire answers with citations. |
 | 🟢 | **[Lantern Learn](https://lanternlearn.com)** | Free online courses for kids, K to 12: coding, science, math, reading, and AI. 50+ courses. On iPhone and iPad. |
 | 🟡 | **[vibld](https://vibld.com)** | An AI application builder. Describe a site or app; get a conventional React and TypeScript project you can read, run, and keep. Public beta. |
 | 🟢 | **[Cite Unseen](https://citeunseen.io)** | An AI discoverability audit: what a site controls that helps AI answer engines understand, trust, cite, and recommend it. |
